@@ -142,6 +142,8 @@ final class DayRolloverTests: XCTestCase {
     private func assertBoardClearsAtMidnight(whileInBackground: Bool) throws {
         DailyReminder.isEnabled = false
         addTeardownBlock { DailyReminder.isEnabled = true }
+        SeasonalIcon.isEnabled = false
+        addTeardownBlock { SeasonalIcon.isEnabled = true }
 
         let playedAt = Date().addingTimeInterval(-60)
         seedFinishedGame(playedAt: playedAt)

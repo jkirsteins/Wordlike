@@ -545,6 +545,7 @@ struct GameHost: View { // swiftlint:disable:this type_body_length
             recalculateNextWord()
             checkForRollover(at: Date())
             DailyReminder.rescheduleForDefaultLanguage(turnCounter: turnCounter)
+            SeasonalIcon.apply()
         }
         .safeSheet(
             item: $activeSheet,

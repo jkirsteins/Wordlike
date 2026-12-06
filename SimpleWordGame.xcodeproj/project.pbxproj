@@ -13,6 +13,8 @@
 		DD1A2B3C4D5E6F7A8B9C0D34 /* DayRolloverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD1A2B3C4D5E6F7A8B9C0D35 /* DayRolloverTests.swift */; };
 		DD1A2B3C4D5E6F7A8B9C0D30 /* DailyReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD1A2B3C4D5E6F7A8B9C0D31 /* DailyReminder.swift */; };
 		DD1A2B3C4D5E6F7A8B9C0D32 /* DailyReminderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD1A2B3C4D5E6F7A8B9C0D33 /* DailyReminderTests.swift */; };
+		DD1A2B3C4D5E6F7A8B9C0D3C /* SeasonalIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD1A2B3C4D5E6F7A8B9C0D3D /* SeasonalIcon.swift */; };
+		DD1A2B3C4D5E6F7A8B9C0D3E /* SeasonalIconTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD1A2B3C4D5E6F7A8B9C0D3F /* SeasonalIconTests.swift */; };
 		BB2C4D5E6F7A8B9C0D2E1A02 /* BuildInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2C4D5E6F7A8B9C0D2E1A01 /* BuildInfo.swift */; };
 		03D30B87D0FD66F0A0EFD682 /* WordListTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3965C6264DE72A75AACC4F40 /* WordListTests.swift */; };
 		9CD550C7BAA20896C42D047A /* lv_A_1.txt in Resources */ = {isa = PBXBuildFile; fileRef = 696502C42459128E8BD9E688 /* lv_A_1.txt */; };
@@ -167,6 +169,8 @@
 		DD1A2B3C4D5E6F7A8B9C0D35 /* DayRolloverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayRolloverTests.swift; sourceTree = "<group>"; };
 		DD1A2B3C4D5E6F7A8B9C0D31 /* DailyReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReminder.swift; sourceTree = "<group>"; };
 		DD1A2B3C4D5E6F7A8B9C0D33 /* DailyReminderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReminderTests.swift; sourceTree = "<group>"; };
+		DD1A2B3C4D5E6F7A8B9C0D3D /* SeasonalIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeasonalIcon.swift; sourceTree = "<group>"; };
+		DD1A2B3C4D5E6F7A8B9C0D3F /* SeasonalIconTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeasonalIconTests.swift; sourceTree = "<group>"; };
 		3965C6264DE72A75AACC4F40 /* WordListTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WordListTests.swift; sourceTree = "<group>"; };
 		696502C42459128E8BD9E688 /* lv_A_1.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = lv_A_1.txt; sourceTree = "<group>"; };
 		6C7DB0EE7A0D0D44128E683F /* WordlikeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WordlikeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -364,6 +368,7 @@
 			children = (
 				3965C6264DE72A75AACC4F40 /* WordListTests.swift */,
 				DD1A2B3C4D5E6F7A8B9C0D33 /* DailyReminderTests.swift */,
+				DD1A2B3C4D5E6F7A8B9C0D3F /* SeasonalIconTests.swift */,
 				DD1A2B3C4D5E6F7A8B9C0D3B /* AppLanguageTests.swift */,
 				DD1A2B3C4D5E6F7A8B9C0D35 /* DayRolloverTests.swift */,
 				DD1A2B3C4D5E6F7A8B9C0D09 /* MockAnalyticsService.swift */,
@@ -549,6 +554,7 @@
 				E7F29B552837DB3C005792DA /* ActivityViewController.swift */,
 				DD1A2B3C4D5E6F7A8B9C0D37 /* AppLanguage.swift */,
 				DD1A2B3C4D5E6F7A8B9C0D31 /* DailyReminder.swift */,
+				DD1A2B3C4D5E6F7A8B9C0D3D /* SeasonalIcon.swift */,
 				E7F29B562837DB3C005792DA /* GameLocale.swift */,
 				E7F29B572837DB3C005792DA /* SheetRoot.swift */,
 				E7F29B582837DB3C005792DA /* UIButtonClose.swift */,
@@ -871,6 +877,7 @@
 			files = (
 				03D30B87D0FD66F0A0EFD682 /* WordListTests.swift in Sources */,
 				DD1A2B3C4D5E6F7A8B9C0D32 /* DailyReminderTests.swift in Sources */,
+				DD1A2B3C4D5E6F7A8B9C0D3E /* SeasonalIconTests.swift in Sources */,
 				DD1A2B3C4D5E6F7A8B9C0D3A /* AppLanguageTests.swift in Sources */,
 				DD1A2B3C4D5E6F7A8B9C0D34 /* DayRolloverTests.swift in Sources */,
 				DD1A2B3C4D5E6F7A8B9C0D0A /* MockAnalyticsService.swift in Sources */,
@@ -931,6 +938,7 @@
 				DD1A2B3C4D5E6F7A8B9C0D04 /* DatadogSetup.swift in Sources */,
 				DD1A2B3C4D5E6F7A8B9C0D07 /* AnalyticsService.swift in Sources */,
 				DD1A2B3C4D5E6F7A8B9C0D30 /* DailyReminder.swift in Sources */,
+				DD1A2B3C4D5E6F7A8B9C0D3C /* SeasonalIcon.swift in Sources */,
 				DD1A2B3C4D5E6F7A8B9C0D38 /* LanguagePicker.swift in Sources */,
 				DD1A2B3C4D5E6F7A8B9C0D36 /* AppLanguage.swift in Sources */,
 				E7F29BF72837DB3C005792DA /* Palette.swift in Sources */,
