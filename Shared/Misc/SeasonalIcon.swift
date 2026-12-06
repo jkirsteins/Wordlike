@@ -4,8 +4,8 @@ import UIKit
 /// December, Christmas on Dec 24-26, fireworks on New Year's Eve, and the
 /// default icon the rest of the year.
 ///
-/// iOS only lets the app change its icon while it is open, so the icon
-/// catches up the next time the app is opened.
+/// iOS only lets the app change its icon while it is open (and shows a short
+/// system alert when it does), so the icon catches up the next time the app is opened.
 enum SeasonalIcon: String, CaseIterable {
     case winter = "AppIcon-Winter"
     case christmas = "AppIcon-Christmas"
@@ -34,25 +34,10 @@ enum SeasonalIcon: String, CaseIterable {
         let wanted = icon(for: now, calendar: calendar)?.rawValue
         guard app.alternateIconName != wanted else { return }
 
-        // On failure the next activation simply tries again.
-        app.setAlternateIconNameSilently(wanted)
-    }
-}
-
-extension UIApplication {
-    /// The public `setAlternateIconName` always shows a "You have changed the icon" alert.
-    /// The private `_setAlternateIconName:completionHandler:` does the same without it
-    /// (shipping App Store apps such as NewsBlur use it). Falls back to the public API,
-    /// alert and all, if the private selector ever goes away.
-    fileprivate func setAlternateIconNameSilently(_ name: String?) {
-        let selector = NSSelectorFromString("_setAlternateIconName:completionHandler:")
-        guard responds(to: selector) else {
-            setAlternateIconName(name)
-            return
+        // iOS 27 cancels the change (NSCocoaError 3072) when it is requested the moment
+        // the app becomes active. On failure the next activation simply tries again.
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+            app.setAlternateIconName(wanted)
         }
-
-        typealias SetIcon = @convention(c) (NSObject, Selector, NSString?, @escaping (NSError?) -> Void) -> Void
-        let setIcon = unsafeBitCast(method(for: selector), to: SetIcon.self)
-        setIcon(self, selector, name as NSString?) { _ in }
     }
 }
