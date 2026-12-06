@@ -99,5 +99,6 @@ Config/Datadog.xcconfig
 !.claude/skills/
 .claude/skills/*
 !.claude/skills/rum-report/
+!.claude/skills/appstore/
 
 .hotcoldplans/
